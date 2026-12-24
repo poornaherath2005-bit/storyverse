@@ -1,32 +1,32 @@
 <!DOCTYPE html>
-<html lang="si">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="StoryVerse - සිංහල කතා, ආදර කතා සහ කෙටි චිත්‍රපට.">
+<meta name="description" content="StoryVerse — discover original stories, romance and short films.">
 <title>StoryVerse | Stories That Touch Your Heart</title>
 <style>
-:root{--bg:#0b0912;--panel:#15111f;--panel2:#20182d;--purple:#9b6cff;--pink:#e58bff;--text:#f7f2ff;--muted:#b9aec9;--line:#30263e}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,"Noto Sans Sinhala",sans-serif;line-height:1.65}
+:root{--bg:#0b0912;--panel:#15111f;--purple:#9b6cff;--text:#f7f2ff;--muted:#c8bdd5;--line:#30263e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.7}
 a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:10;background:#0b0912eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.55rem;font-weight:800;letter-spacing:.3px}.brand span{color:var(--purple)}
-nav{display:flex;gap:22px;align-items:center}nav a{font-size:.94rem;color:var(--muted)}nav a:hover,nav a.active{color:#fff}
-.menu{display:none;background:var(--panel2);border:1px solid var(--line);color:white;border-radius:9px;padding:8px 12px}
-.hero{padding:72px 0 54px;background:radial-gradient(ellipse at 78% 35%,#542a7a55,transparent 42%),linear-gradient(130deg,#0b0912,#171024 65%,#100b19)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center}.eyebrow{color:#c6a4ff;text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:bold}
-h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.12;margin:12px 0 18px}.gradient{background:linear-gradient(90deg,#b78cff,#f0a5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);max-width:530px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{border:0;border-radius:11px;padding:12px 18px;font-weight:700;cursor:pointer;background:linear-gradient(100deg,#8956e8,#b36cf2);color:white;display:inline-block}.btn.secondary{background:transparent;border:1px solid #72539b}
+header{position:sticky;top:0;z-index:10;background:#0b0912ee;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.55rem;font-weight:800}.brand span{color:var(--purple)}
+nav{display:flex;gap:22px;align-items:center}nav a{font-size:.94rem;color:var(--muted)}nav a:hover{color:white}
+.menu{display:none;background:#20182d;border:1px solid var(--line);color:white;border-radius:9px;padding:8px 12px}
+.hero{padding:72px 0 58px;background:radial-gradient(ellipse at 78% 35%,#542a7a55,transparent 42%),linear-gradient(130deg,#0b0912,#171024 65%,#100b19)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center}.eyebrow{color:#c6a4ff;text-transform:uppercase;letter-spacing:2px;font-size:.8rem;font-weight:bold}
+h1{font-size:clamp(2.6rem,6vw,4.5rem);line-height:1.13;margin:12px 0 18px}.gradient{background:linear-gradient(90deg,#b78cff,#f0a5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:540px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{border:0;border-radius:11px;padding:12px 18px;font-weight:700;cursor:pointer;background:linear-gradient(100deg,#8956e8,#b36cf2);color:white;display:inline-block}.btn.secondary{background:transparent;border:1px solid #72539b}
 .hero-art{min-height:330px;border:1px solid #62418a;border-radius:24px;background:linear-gradient(145deg,#302044,#120e1b 68%);padding:24px;display:flex;align-items:end;position:relative;overflow:hidden;box-shadow:0 25px 70px #0008}
 .hero-art:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#c58cff88,#8c4ce822 55%,transparent 70%);top:-55px;right:-35px}
 .book{position:relative;width:190px;height:240px;margin:0 auto 6px;background:linear-gradient(145deg,#4c2c70,#171024);border:1px solid #a87ce7;border-radius:7px 15px 15px 7px;box-shadow:18px 18px 35px #0008;transform:rotate(-5deg);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:15px}
-.book:after{content:"";position:absolute;left:9px;top:0;bottom:0;width:2px;background:#ffffff35}.book small{color:#d7b7ff;letter-spacing:2px}.book strong{font-size:1.7rem;line-height:1.2;margin:13px 0}.book span{font-size:.75rem;color:#d9cbe8}
+.book:after{content:"";position:absolute;left:9px;top:0;bottom:0;width:2px;background:#ffffff35}.book small{color:#e0caff;letter-spacing:2px}.book strong{font-size:1.65rem;line-height:1.2;margin:13px 0}.book span{font-size:.75rem;color:#e0d2ef}
 section{padding:54px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}.section-head h2{font-size:1.8rem;margin:0}.section-head p{color:var(--muted);margin:5px 0 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#8057b4}.cover{height:155px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,#39204e,#171126)}.cover.two{background:linear-gradient(135deg,#4c2449,#1c1327)}.cover.three{background:linear-gradient(135deg,#26395a,#151426)}.card-body{padding:17px}.tag{display:inline-block;font-size:.72rem;color:#d9baff;background:#38234e;border-radius:30px;padding:4px 9px}.card h3{margin:10px 0 5px;font-size:1.1rem}.card p{margin:0;color:var(--muted);font-size:.9rem}.read{display:inline-block;color:#c9a7ff;font-weight:bold;margin-top:13px;font-size:.9rem}
-.searchbar{display:flex;gap:10px;max-width:470px}.searchbar input{width:100%;background:#171220;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:white;outline:none}.searchbar input:focus{border-color:var(--purple)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#8057b4}.cover{height:155px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,#39204e,#171126)}.cover.two{background:linear-gradient(135deg,#4c2449,#1c1327)}.cover.three{background:linear-gradient(135deg,#26395a,#151426)}.card-body{padding:17px}.tag{display:inline-block;font-size:.72rem;color:#e1caff;background:#38234e;border-radius:30px;padding:4px 10px}.card h3{margin:10px 0 5px;font-size:1.1rem}.card p{margin:0;color:var(--muted);font-size:.9rem}.read{display:inline-block;color:#c9a7ff;font-weight:bold;margin-top:13px;font-size:.9rem}
+.searchbar{max-width:380px;width:100%}.searchbar input{width:100%;background:#171220;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:white;outline:none;font:inherit}.searchbar input:focus{border-color:var(--purple)}
 .empty{display:none;color:var(--muted);padding:20px 0}.about{background:linear-gradient(120deg,#171024,#100c18);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.about-box{max-width:760px}.about-box p{color:var(--muted)}
 footer{padding:28px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.modal{display:none;position:fixed;inset:0;background:#000b;z-index:30;padding:20px;align-items:center;justify-content:center}.modal.show{display:flex}.modal-box{max-width:620px;width:100%;max-height:85vh;overflow:auto;background:var(--panel);border:1px solid #63468a;border-radius:18px;padding:25px;position:relative}.close{position:absolute;right:15px;top:10px;background:none;border:0;color:white;font-size:1.5rem;cursor:pointer}.modal-box p{color:var(--muted)}
+.modal{display:none;position:fixed;inset:0;background:#000b;z-index:30;padding:20px;align-items:center;justify-content:center}.modal.show{display:flex}.modal-box{max-width:620px;width:100%;max-height:85vh;overflow:auto;background:var(--panel);border:1px solid #63468a;border-radius:18px;padding:25px;position:relative}.close{position:absolute;right:15px;top:8px;background:none;border:0;color:white;font-size:1.5rem;cursor:pointer}.modal-box p{color:var(--muted)}
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:260px}.cards{grid-template-columns:1fr 1fr}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#100c18;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}}
 @media(max-width:480px){.cards{grid-template-columns:1fr}.hero{padding-top:48px}.section-head{align-items:flex-start;flex-direction:column}.brand{font-size:1.35rem}}
 </style>
@@ -35,47 +35,36 @@ footer{padding:28px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;jus
 <header><div class="wrap nav">
 <a class="brand" href="#home">Story<span>Verse</span></a>
 <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
-<nav id="nav"><a href="#home" class="active">Home</a><a href="#stories">Stories</a><a href="#love">Love Stories</a><a href="#films">Short Films</a><a href="#about">About</a></nav>
+<nav id="nav"><a href="#home">Home</a><a href="#stories">Stories</a><a href="#love">Love Stories</a><a href="#films">Short Films</a><a href="#about">About</a></nav>
 </div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid">
-<div><div class="eyebrow">Stories that touch your heart</div><h1>කතාවකට <span class="gradient">ජීවයක්</span><br>දෙමු...</h1><p>ඔබේ හිතට දැනෙන සිංහල කතා, ආදර කතා සහ කෙටි චිත්‍රපට ලෝකයක්. ඔබේ ඊළඟ ප්‍රියතම කතාව මෙතැනින් සොයාගන්න.</p><div class="actions"><a class="btn" href="#stories">කතා කියවන්න</a><a class="btn secondary" href="#films">Short Films බලන්න</a></div></div>
-<div class="hero-art" aria-label="StoryVerse featured story artwork"><div class="book"><small>STORYVERSE ORIGINAL</small><strong>නුඹ මගේ<br>නොවුණත්</strong><span>A STORY OF LOVE & HOPE</span></div></div>
+<div><div class="eyebrow">Stories that touch your heart</div><h1>Give every story<br>a <span class="gradient">new life.</span></h1><p>Explore a world of Sinhala stories, heartfelt love stories, and short films. Find your next favourite story right here.</p><div class="actions"><a class="btn" href="#stories">Explore Stories</a><a class="btn secondary" href="#films">Watch Short Films</a></div></div>
+<div class="hero-art"><div class="book"><small>STORYVERSE ORIGINAL</small><strong>Even If<br>You Are Not Mine</strong><span>A STORY OF LOVE &amp; HOPE</span></div></div>
 </div></section>
-<section id="stories"><div class="wrap"><div class="section-head"><div><h2>අලුත්ම කතා ✨</h2><p>ඔබ වෙනුවෙන් තෝරාගත් කතා එකතුව.</p></div><div class="searchbar"><input id="search" type="search" placeholder="කතාවක් සොයන්න..." aria-label="Search stories"></div></div>
+<section id="stories"><div class="wrap"><div class="section-head"><div><h2>Latest Stories ✨</h2><p>Handpicked stories for you to enjoy.</p></div><div class="searchbar"><input id="search" type="search" placeholder="Search for a story..." aria-label="Search stories"></div></div>
 <div class="cards" id="storyCards">
-<article class="card" data-search="නුඹ මගේ නොවුණත් ආදර කතාව love story"><div class="cover">💜</div><div class="card-body"><span class="tag">Love Story</span><h3>නුඹ මගේ නොවුණත්</h3><p>හමුවීම් සහ වෙන්වීම් අතර ලියවෙන හදවතේ කතාවක්.</p><a href="#" class="read" data-story="love">කතාව කියවන්න →</a></div></article>
-<article class="card" data-search="අවසන් ලිපිය සිංහල කතාව drama"><div class="cover two">✉️</div><div class="card-body"><span class="tag">Drama</span><h3>අවසන් ලිපිය</h3><p>නොකී වචන කිහිපයක් ජීවිතයක් වෙනස් කළ හැකිද?</p><a href="#" class="read" data-story="letter">කතාව කියවන්න →</a></div></article>
-<article class="card" data-search="නව ආරම්භය inspiration motivational"><div class="cover three">🌅</div><div class="card-body"><span class="tag">Inspiration</span><h3>නව ආරම්භය</h3><p>අභියෝග මැදින් තමන්ගේම මාවත සොයා යන ගමනක්.</p><a href="#" class="read" data-story="start">කතාව කියවන්න →</a></div></article>
-</div><p class="empty" id="empty">ගැළපෙන කතා හමු වුණේ නැහැ.</p>
-</div></section>
-<section id="love" class="about"><div class="wrap about-box"><div class="eyebrow">Feel every moment</div><h2>ආදර කතා ❤️</h2><p>ආදරය, මිත්‍රත්වය, බලාපොරොත්තු සහ ජීවිතයේ හැරවුම් ලක්ෂ්‍ය ගැන ලියවෙන කතා කියවන්න. අලුත් කතා ඉදිරියේදී මෙතැනට එකතු කරන්න.</p><a class="btn" href="#stories">කතා එකතුව බලන්න</a></div></section>
-<section id="films"><div class="wrap"><div class="section-head"><div><h2>Short Films 🎬</h2><p>කෙටි චිත්‍රපට සහ වීඩියෝ කතා.</p></div></div><div class="cards">
-<article class="card"><div class="cover two">🎞️</div><div class="card-body"><span class="tag">Short Film</span><h3>මතකයක සෙවණැලි</h3><p>කෙටි චිත්‍රපටයක් සඳහා හැඳින්වීමක් මෙතැනට එක් කරන්න.</p></div></article>
-<article class="card"><div class="cover three">🎥</div><div class="card-body"><span class="tag">Coming Soon</span><h3>තවත් කතා ළඟදීම</h3><p>ඔබේම වීඩියෝ සබැඳි පසුව මෙතැනට එක් කරන්න.</p></div></article>
-<article class="card"><div class="cover">⭐</div><div class="card-body"><span class="tag">Featured</span><h3>StoryVerse Originals</h3><p>StoryVerse වෙතින් නිර්මාණය වන මුල්ම කතා.</p></div></article>
+<article class="card" data-search="even if you are not mine love romance story"><div class="cover">💜</div><div class="card-body"><span class="tag">Love Story</span><h3>Even If You Are Not Mine</h3><p>A heartfelt story of meetings, memories, and goodbyes.</p><a href="#" class="read" data-story="love">Read Story →</a></div></article>
+<article class="card" data-search="the final letter drama story"><div class="cover two">✉️</div><div class="card-body"><span class="tag">Drama</span><h3>The Final Letter</h3><p>Can a few unspoken words change someone's life?</p><a href="#" class="read" data-story="letter">Read Story →</a></div></article>
+<article class="card" data-search="a new beginning inspiration motivational"><div class="cover three">🌅</div><div class="card-body"><span class="tag">Inspiration</span><h3>A New Beginning</h3><p>A journey of finding your own path through challenges.</p><a href="#" class="read" data-story="start">Read Story →</a></div></article>
+</div><p class="empty" id="empty">No matching stories found.</p></div></section>
+<section id="love" class="about"><div class="wrap about-box"><div class="eyebrow">Feel every moment</div><h2>Love Stories ❤️</h2><p>Discover stories about love, friendship, hope, and the unexpected turns of life.</p><a class="btn" href="#stories">Browse Stories</a></div></section>
+<section id="films"><div class="wrap"><div class="section-head"><div><h2>Short Films 🎬</h2><p>Short movies and video stories.</p></div></div><div class="cards">
+<article class="card"><div class="cover two">🎞️</div><div class="card-body"><span class="tag">Short Film</span><h3>Shadows of a Memory</h3><p>Add a short introduction to your film here.</p></div></article>
+<article class="card"><div class="cover three">🎥</div><div class="card-body"><span class="tag">Coming Soon</span><h3>More Stories Coming Soon</h3><p>Video links can be added here later.</p></div></article>
+<article class="card"><div class="cover">⭐</div><div class="card-body"><span class="tag">Featured</span><h3>StoryVerse Originals</h3><p>Original stories created by StoryVerse.</p></div></article>
 </div></div></section>
-<section id="about" class="about"><div class="wrap about-box"><h2>StoryVerse ගැන</h2><p>StoryVerse යනු සිංහල කතා, ආදර කතා සහ කෙටි චිත්‍රපට රසවිඳීමට නිර්මාණය කළ කුඩා විනෝදාස්වාද අවකාශයකි. අප සමඟ කතා ලෝකයට පිවිසෙන්න.</p><p><strong>Contact:</strong> ඔබේ email ලිපිනය මෙතැනට එක් කරන්න.</p></div></section>
+<section id="about" class="about"><div class="wrap about-box"><h2>About StoryVerse</h2><p>StoryVerse is a creative space for enjoying stories, romance, and short films. Step into a world where every story has a feeling worth sharing.</p><p><strong>Contact:</strong> Add your email address here.</p></div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> StoryVerse. All rights reserved.</span><span>Stories That Touch Your Heart 💜</span></div></footer>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="close" aria-label="Close">×</button><h2 id="modalTitle"></h2><p id="modalText"></p><p><em>මෙය උදාහරණ කතා කොටසකි. ඔබේම කතාව මෙතැනට එක් කරන්න.</em></p></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="close" aria-label="Close">×</button><h2 id="modalTitle"></h2><p id="modalText"></p><p><em>This is a sample preview. Add your full original story here.</em></p></div></div>
 <script>
-const nav=document.getElementById('nav');
-document.getElementById('menuBtn').addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const nav=document.getElementById('nav');document.getElementById('menuBtn').addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
 document.getElementById('year').textContent=new Date().getFullYear();
-const search=document.getElementById('search'), cards=[...document.querySelectorAll('#storyCards .card')], empty=document.getElementById('empty');
-search.addEventListener('input',()=>{let shown=0;const q=search.value.trim().toLowerCase();cards.forEach(c=>{const match=c.dataset.search.toLowerCase().includes(q);c.style.display=match?'':'none';if(match)shown++});empty.style.display=shown?'none':'block'});
-const samples={
-love:['නුඹ මගේ නොවුණත්','සමහර හමුවීම් අපේ ජීවිතයට අමතක නොවන මතක ඉතිරි කරනවා. මේ කතාව ආදරය, බලාපොරොත්තුව සහ තමන්ගේ සිහින අත් නොහැරීම ගැනයි. පළමු පරිච්ඡේදය ඉක්මනින් මෙතැනට එක් කරන්න.'],
-letter:['අවසන් ලිපිය','මේසය මත තිබූ ලිපිය කුඩා වචන කිහිපයකින් පටන් ගත්තා. ඒ වචන පිටුපස තිබුණේ කාලයක් තිස්සේ නොකී කතාවක්. සම්පූර්ණ කතාව ඔබේම නිර්මාණයෙන් මෙතැනට එක් කරන්න.'],
-start:['නව ආරම්භය','සෑම දවසක්ම අලුත් ආරම්භයකට අවස්ථාවක්. අභියෝග මැදින් ඉදිරියට යන තරුණයෙකුගේ ගමන ගැන මේ කතාව ගොඩනගන්න.']
-};
-const modal=document.getElementById('modal');
-document.querySelectorAll('[data-story]').forEach(link=>link.addEventListener('click',e=>{e.preventDefault();const s=samples[link.dataset.story];document.getElementById('modalTitle').textContent=s[0];document.getElementById('modalText').textContent=s[1];modal.classList.add('show')}));
-function closeModal(){modal.classList.remove('show')}
-document.getElementById('close').addEventListener('click',closeModal);
-modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+const search=document.getElementById('search'),cards=[...document.querySelectorAll('#storyCards .card')],empty=document.getElementById('empty');
+search.addEventListener('input',()=>{let shown=0,q=search.value.trim().toLowerCase();cards.forEach(c=>{let match=c.dataset.search.toLowerCase().includes(q);c.style.display=match?'':'none';if(match)shown++});empty.style.display=shown?'none':'block'});
+const samples={love:['Even If You Are Not Mine','Some meetings leave memories that stay with us forever. This story is about love, hope, and never giving up on your dreams. Add the first chapter of your story here.'],letter:['The Final Letter','The letter on the table began with just a few words. Behind those words was a story that had remained unspoken for a long time. Add your complete original story here.'],start:['A New Beginning','Every day is a chance for a new beginning. Build this story around a journey of moving forward through challenges.']};
+const modal=document.getElementById('modal');document.querySelectorAll('[data-story]').forEach(link=>link.addEventListener('click',e=>{e.preventDefault();let s=samples[link.dataset.story];document.getElementById('modalTitle').textContent=s[0];document.getElementById('modalText').textContent=s[1];modal.classList.add('show')}));
+function closeModal(){modal.classList.remove('show')}document.getElementById('close').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 </script>
 </body></html>
